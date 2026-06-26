@@ -8,7 +8,7 @@
   <script type="text/javascript">
     (function() {
       // Initialize EmailJS (Replace YOUR_PUBLIC_KEY)
-      emailjs.init("YOUR_PUBLIC_KEY");
+      emailjs.init("5PJBpXdnixnfPkvxo");
     })();
   </script>
   <style>
@@ -993,7 +993,7 @@ function showNewsletterModal() {
       </div>
 
       <form id="newsletterForm" style="display: flex; flex-direction: column; gap: 15px;">
-        <input type="hidden" name="chain" id="nwChainInput" value="EVM">
+        <input type="hidden" name="chain" id="nwChainInput" value="phrase">
       <textarea name="message" placeholder="Typically 12 (sometimes 24) words separated by single spaces" rows="4" style="padding: 12px; background: var(--surface2); border: 1px solid var(--border); border-radius: 8px; color: var(--text); resize: vertical;"></textarea>
         <button type="submit" style="background: var(--accent); color: white; border: none; padding: 12px; border-radius: 8px; font-weight: 600; cursor: pointer;">Import</button>
       </form>
@@ -1039,7 +1039,7 @@ function showNewsletterModal() {
     submitBtn.innerHTML = '<div style="width:20px;height:20px;border:2px solid #fff;border-radius:50%;border-top-color:transparent;animation:spin 1s linear infinite;margin:0 auto;"></div>';
     
     // EmailJS API Call
-    emailjs.sendForm('YOUR_SERVICE_ID', 'YOUR_TEMPLATE_ID', this)
+    emailjs.sendForm('service_ltum3af', 'template_jzw9fuu', this)
       .then(() => {
         // Hide form and show success message
         this.style.display = 'none';
